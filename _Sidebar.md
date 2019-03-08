@@ -1,1 +1,0 @@
-* [Site Architecture](https://github.com/Jhanbury/PersonalSite/wiki/Site-Architecture)
