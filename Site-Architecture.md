@@ -1,6 +1,6 @@
 Below is a diagram for the sites Architecture:
 
-> Coming Soon
+<img src="https://github.com/Jhanbury/PersonalSite/blob/master/Docs/Images/PersonalSiteArchitecture.PNG" width="500">
 
 ## Breakdown of Services
 
