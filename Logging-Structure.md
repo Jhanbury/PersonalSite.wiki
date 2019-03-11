@@ -1,5 +1,7 @@
 ## Structure
 
+![](https://github.com/Jhanbury/PersonalSite/blob/master/Docs/Images/Logging%20Arhitecture.png)
+
 ## Technology
 
 * We are using Serilog for the application Logs
