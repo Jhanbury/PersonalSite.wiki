@@ -25,3 +25,7 @@ This extends the pattern to allow keys of various types such as Guids, ints and 
     {
         
     }
+
+
+## Dependency Injection
+Todo
