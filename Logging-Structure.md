@@ -1,6 +1,7 @@
 ## Structure
 
-![](https://github.com/Jhanbury/PersonalSite/blob/master/Docs/Images/Logging%20Arhitecture.png)
+All sites/workers and APIs will have a tag to identify where the log data is coming from.
+This allows the log view to be filtered by application for easier access to information
 
 ## Technology
 
